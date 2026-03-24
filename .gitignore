@@ -1,0 +1,37 @@
+# Environment — NEVER commit
+.env
+*.env.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# ML model weights (large files)
+backend/models/weights/*.pt
+backend/models/weights/*.pkl
+backend/models/weights/*.h5
+
+# Logs
+*.log
+logs/
+
+# Docker
+.dockerignore
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp

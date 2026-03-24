@@ -1,0 +1,44 @@
+# ─── Web Framework ──────────────────────────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+websockets==12.0
+python-multipart==0.0.9
+
+# ─── Database ───────────────────────────────────────────────────
+sqlalchemy==2.0.30
+asyncpg==0.29.0
+alembic==1.13.1
+
+# ─── Cache ──────────────────────────────────────────────────────
+redis==5.0.4
+aioredis==2.0.1
+
+# ─── Trading ────────────────────────────────────────────────────
+alpaca-py==0.20.0
+
+# ─── Data & Analysis ────────────────────────────────────────────
+pandas==2.2.2
+numpy==1.26.4
+yfinance==0.2.38
+pandas-ta==0.3.14b0
+
+# ─── Machine Learning ───────────────────────────────────────────
+scikit-learn==1.4.2
+torch==2.3.0
+gymnasium==0.29.1
+stable-baselines3==2.3.2
+
+# ─── NLP / Sentiment ────────────────────────────────────────────
+transformers==4.41.0
+torch-sentiment==0.1.0
+newsapi-python==0.2.7
+
+# ─── Utilities ──────────────────────────────────────────────────
+python-dotenv==1.0.1
+pydantic==2.7.1
+pydantic-settings==2.2.1
+httpx==0.27.0
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+schedule==1.2.1
+loguru==0.7.2
